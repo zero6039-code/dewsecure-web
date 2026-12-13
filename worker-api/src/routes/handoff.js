@@ -42,7 +42,7 @@ handoffRoute.post('/handoff/verify', async (c) => {
       return c.json({ error: 'Failed to generate session' }, 500);
     }
 
-    return c.json({ token_hash: linkData.properties.token_hash });
+    return c.json({ token_hash: linkData.properties.hashed_token });
   } catch (err) {
     return c.json({ error: 'Internal Server Error' }, 500);
   }
