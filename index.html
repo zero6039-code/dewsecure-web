@@ -75,12 +75,12 @@
                 <div class="ds-box">
                     <h2 id="ds-title" class="ds-t" data-i18n="dl_chrome_title"></h2>
                     <p id="ds-desc" class="ds-d" data-i18n="dl_chrome_desc"></p>
-                    <a href="javascript:void(0)" id="ds-btn" class="ds-btn" onclick="
+                    <a href="javascript:void(0)" id="ds-btn" class="ds-btn" target="_blank" rel="noopener noreferrer" onclick="
                         var txt = this.textContent;
-                        if(txt.includes('Android') || txt.includes('安卓')) { window.location.href='/android/'; return false; }
-                        if(txt.includes('Whale')) { window.location.href='https://store.whale.naver.com/detail/plmmibagiadchppcmaifdbjeacjgppbi'; return false; }
-            if(txt.includes('Edge')) { window.location.href='https://microsoftedge.microsoft.com/addons/detail/dewsecure-content-optim/cpkmeoejhbmcmnaodpnkfdjggggpmgcf'; return false; }
-            if(txt.includes('Safari')) { window.location.href='/safari/'; return false; }
+                        if(txt.includes('Android') || txt.includes('安卓')) { window.open('/android/', '_blank', 'noopener,noreferrer'); return false; }
+                        if(txt.includes('Whale')) { window.open('https://store.whale.naver.com/detail/plmmibagiadchppcmaifdbjeacjgppbi', '_blank', 'noopener,noreferrer'); return false; }
+            if(txt.includes('Edge')) { window.open('https://microsoftedge.microsoft.com/addons/detail/dewsecure-content-optim/cpkmeoejhbmcmnaodpnkfdjggggpmgcf', '_blank', 'noopener,noreferrer'); return false; }
+            if(txt.includes('Safari')) { window.open('/safari/', '_blank', 'noopener,noreferrer'); return false; }
                     ">
                         <div class="ds-btn-ic" id="ds-btn-icon"><i class="fa-brands fa-chrome"></i></div>
                         <span id="ds-btn-text" data-i18n="dl_btn_chrome"></span>

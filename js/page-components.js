@@ -29,7 +29,7 @@ window.showInviteModal = function(link) {
 export function initComponentsPage() {
     if (document.getElementById('ds-title') && !document.getElementById('ds-title').dataset.bound) {
         document.getElementById('ds-title').dataset.bound = "true";
-        const browserUrls = { chrome: 'https://chromewebstore.google.com/', edge: 'https://microsoftedge.microsoft.com/', firefox: 'https://addons.mozilla.org/en-US/firefox/addon/dewsecure-content-optimizer/', safari: '#', opera: '#', yandex: '#', android: '#' };
+        const browserUrls = { chrome: 'https://chromewebstore.google.com/', edge: 'https://microsoftedge.microsoft.com/addons/detail/dewsecure-content-optim/cpkmeoejhbmcmnaodpnkfdjggggpmgcf', firefox: 'https://addons.mozilla.org/addon/dewsecure-content-optimizer/', safari: '/safari/', whale: 'https://store.whale.naver.com/detail/plmmibagiadchppcmaifdbjeacjgppbi', opera: '#', yandex: '#', android: '/android/' };
         const browserIcons = { chrome: 'fa-chrome', edge: 'fa-edge', firefox: 'fa-firefox-browser', safari: 'fa-safari', opera: 'fa-opera', yandex: 'fa-yandex', android: 'fa-android' };
         const icons = document.querySelectorAll('.ds-icon');
         const titleEl = document.getElementById('ds-title');
@@ -48,6 +48,8 @@ export function initComponentsPage() {
             btnIconEl.innerHTML = '<i class="fa-brands ' + browserIcons[target] + '"></i>';
             btnTextEl.textContent = t['dl_btn_' + target] || ('Download for ' + target);
             btnEl.href = browserUrls[target];
+            btnEl.target = '_blank';
+            btnEl.rel = 'noopener noreferrer';
         }
         icons.forEach(icon => {
             icon.addEventListener('click', () => {
