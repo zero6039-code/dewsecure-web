@@ -30,8 +30,6 @@ jobs:
         uses: actions/setup-node@1e60f620b9541d16bece96c5465dc8ee9832be0b
         with:
           node-version: '22'
-          cache: 'npm'
-          cache-dependency-path: 'worker-api/package-lock.json'
 
       - name: Check Locales 
         run: node .github/check-locales.js
