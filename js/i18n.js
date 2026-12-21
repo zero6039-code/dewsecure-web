@@ -17,7 +17,6 @@ window.loadLanguage = async function(lang, showLoading = true) {
         const path = window.location.pathname;
         let modules = ['common']; // 全局必载
         
-        if (path.includes('/pricing') || path === '/pricing.html') modules.push('pricing');
         if (path.includes('/guide') || path === '/guide.html') modules.push('guide');
 
         // 2. 并发拉取所有需要的语言包
